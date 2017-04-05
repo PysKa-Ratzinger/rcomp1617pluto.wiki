@@ -8,7 +8,8 @@ The software, after having asked the user what folder he would like to share ove
 every 30 seconds a UDP packet that follow the following BNF grammar:
 
     packet:     header dict
-    header:     "tport:" port
+    header:     "PLUTO_" version "tport:" port
+    version:    'v' number ';'
     port:       number
     dict:       'd' entry_list 'e'
     entry_list: | entry entry_list
